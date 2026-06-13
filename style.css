@@ -1,0 +1,10 @@
+#titolo1 {text-align: center;}
+#titolo2{text-align: center;}
+#immagine{ 
+    width: 500px ;
+    display: block;
+    margin-left:auto ;
+    margin-right: auto;
+}
+
+
